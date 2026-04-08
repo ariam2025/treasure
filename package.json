@@ -1,0 +1,26 @@
+{
+  "name": "web3-solidity-project",
+  "version": "1.0.0",
+  "description": "Smart Contract SimpleVault en Solidity con Hardhat",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "test:gas": "REPORT_GAS=true hardhat test",
+    "coverage": "hardhat coverage",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "deploy:mumbai": "hardhat run scripts/deploy.js --network mumbai",
+    "interact:local": "hardhat run scripts/interact.js --network localhost",
+    "lint": "solhint 'contracts/**/*.sol'",
+    "clean": "hardhat clean"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.22.0",
+    "solhint": "^4.5.4"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
