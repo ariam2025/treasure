@@ -1,12 +1,6 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
 
-/**
- * @title SimpleVault
- * @author Your Name
- * @notice Vault contract that allows depositing, withdrawing, and checking ETH balances.
- * @dev Implements basic access control and emits events on every operation.
- */
 contract SimpleVault {
     // -------------------------
     // State Variables
